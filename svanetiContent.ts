@@ -1,3 +1,10 @@
+import heroUshbaImg from '../assets/images/svaneti_hero_ushba_1796310030653.jpg';
+import ushguliTowersImg from '../assets/images/svaneti_ushguli_towers_1796310031546.jpg';
+import mestiaVillageImg from '../assets/images/svaneti_mestia_village_1796310031614.jpg';
+import enguriRiverImg from '../assets/images/svaneti_enguri_river_1796310032011.jpg';
+import caucasusGlaciersImg from '../assets/images/svaneti_caucasus_glaciers_1796310033074.jpg';
+import tetnuldiMeadowsImg from '../assets/images/svaneti_tetnuldi_meadows_1796310033764.jpg';
+
 export type PageId =
   | 'home'
   | 'introduction'
@@ -48,8 +55,8 @@ export interface TerrainLandmark {
 }
 
 export const HERO_MEDIA = {
-  background: `${import.meta.env.BASE_URL}src/assets/images/svaneti_hero_ushba_1796310030653.jpg`,
-  glacierBackdrop: `${import.meta.env.BASE_URL}src/assets/images/svaneti_caucasus_glaciers_1796310033074.jpg`,
+  background: heroUshbaImg,
+  glacierBackdrop: caucasusGlaciersImg,
   alt: 'მთა უშბას ორკაპა მწვერვალი და სვანური კოშკები დილის ნისლში',
 };
 
@@ -119,8 +126,8 @@ export const SVANETI_CHAPTERS: SvanetiChapter[] = [
     ],
     highlightQuote:
       'რელიეფის სიმაღლეთა მკვეთრი ამპლიტუდა და იზოლირებული ხეობები სვანეთს კავკასიონის გამორჩეულ გეოგრაფიულ ფენომენად აქცევს.',
-    image: `${import.meta.env.BASE_URL}src/assets/images/svaneti_hero_ushba_1796310030653.jpg`,
-    bgImage: `${import.meta.env.BASE_URL}src/assets/images/svaneti_hero_ushba_1796310030653.jpg`,
+    image: heroUshbaImg,
+    bgImage: heroUshbaImg,
     imageCaption: 'სურ. 1 — მთა უშბა და სვანური კოშკები ზემო სვანეთის ალპურ ხეობაში',
     imageAlt: 'მთა უშბა და სვანური კოშკები დილის ნისლში',
     metrics: [
@@ -140,8 +147,8 @@ export const SVANETI_CHAPTERS: SvanetiChapter[] = [
       'სვანეთი მდებარეობს საქართველოს ჩრდილო-დასავლეთ ნაწილში, კავკასიონის მთავარი წყალგამყოფი ქედის სამხრეთ ფერდობებზე. ჩრდილოეთით და ჩრდილო-აღმოსავლეთით მას ესაზღვრება რუსეთის ფედერაცია, კერძოდ ყაბარდო-ბალყარეთისა და ყარაჩაი-ჩერქეზეთის რესპუბლიკები, ხოლო სამხრეთით და დასავლეთით იგი აფხაზეთს, სამეგრელოსა და რაჭა-ლეჩხუმს ეკვრის.',
       'ბუნებრივი ოროგრაფიული ბარიერის — სვანეთის ქედის — მეშვეობით რეგიონი ორ მკაფიოდ გამოხატულ ნაწილად იყოფა: ზემო სვანეთად, რომელიც მდინარე ენგურის ზემო წელის აუზს მოიცავს და მესტიის მუნიციპალიტეტშია მოქცეული, და ქვემო სვანეთად, რომელიც მდინარე ცხენისწყლის ხეობაში მდებარეობს და ლენტეხის მუნიციპალიტეტს ქმნის. ამ ორ ნაწილს ერთმანეთთან ზაგაროს მაღალმთიანი უღელტეხილი აკავშირებს, რომლის სიმაღლე ზღვის დონიდან 2,623 მეტრს აღწევს.',
     ],
-    image: `${import.meta.env.BASE_URL}src/assets/images/svaneti_ushguli_towers_1796310031546.jpg`,
-    bgImage: `${import.meta.env.BASE_URL}src/assets/images/svaneti_ushguli_towers_1796310031546.jpg`,
+    image: ushguliTowersImg,
+    bgImage: ushguliTowersImg,
     imageCaption: 'სურ. 2 — უშგულის თემი და სვანეთის ქედის ჩრდილოეთ კალთები შხარას ფონზე',
     imageAlt: 'უშგულის სოფელი და კოშკები შხარას მთის წინ',
     metrics: [
@@ -161,8 +168,8 @@ export const SVANETI_CHAPTERS: SvanetiChapter[] = [
       'რთული მთიანი რელიეფისა და მკაცრი ზამთრის პირობების გამო სვანეთი საქართველოს ერთ-ერთ ყველაზე მეჩხერად დასახლებულ რეგიონს განეკუთვნება. მოსახლეობა ძირითადად თავმოყრილია მდინარეთა ხეობების გაფართოებულ ტერასებზე, მზიან სამხრეთ კალთებსა და ალპურ ქვაბულებში, სადაც სასოფლო-სამეურნეო სავარგულები და საძოვრები ბუნებრივად არის ხელმისაწვდომი. ზემო სვანეთში მცხოვრები მოსახლეობა მესტიისა და მიმდებარე თემების გარშემო ნაწილდება, ხოლო ქვემო სვანეთში მთავარ ცენტრს ლენტეხი წარმოადგენს.',
       'მხარის მკვიდრი მოსახლეობა — სვანები — ქართველთა ერთ-ერთ უძველეს ეთნოგრაფიულ ჯგუფს შეადგენენ და ფლობენ ქართველურ ენათა ოჯახში შემავალ სვანურ ენას. საუკუნეების განმავლობაში მაღალმთიან გარემოში ცხოვრებამ ჩამოაყალიბა მტკიცე თემური თვითმმართველობა, უნიკალური სამშენებლო ტრადიცია — საგვარეულო მაჩუბები და კოშკები — და მთის ეკონომიკის ისეთი მოდელი, რომელიც მესაქონლეობას, მეფუტკრეობასა და ბოლო ათწლეულებში განვითარებულ ეკოტურიზმს ეფუძნება.',
     ],
-    image: `${import.meta.env.BASE_URL}src/assets/images/svaneti_mestia_village_1796310031614.jpg`,
-    bgImage: `${import.meta.env.BASE_URL}src/assets/images/svaneti_mestia_village_1796310031614.jpg`,
+    image: mestiaVillageImg,
+    bgImage: mestiaVillageImg,
     imageCaption: 'სურ. 3 — მესტიის ისტორიული განაშენიანება და მთის თემების ყოფა',
     imageAlt: 'მესტიის ტრადიციული ქვის სახლები და სვანური კოშკები',
     metrics: [
@@ -184,8 +191,8 @@ export const SVANETI_CHAPTERS: SvanetiChapter[] = [
     ],
     highlightQuote:
       'მყინვარების ნადნობი წყლებით ნასაზრდოები ენგური და ცხენისწყალი ქმნიან დასავლეთ საქართველოს ჰიდროლოგიური სისტემის ხერხემალს.',
-    image: `${import.meta.env.BASE_URL}src/assets/images/svaneti_enguri_river_1796310032011.jpg`,
-    bgImage: `${import.meta.env.BASE_URL}src/assets/images/svaneti_enguri_river_1796310032011.jpg`,
+    image: enguriRiverImg,
+    bgImage: enguriRiverImg,
     imageCaption: 'სურ. 4 — ფირუზისფერი მდინარე ენგურის კანიონი სვანეთის მთიანეთში',
     imageAlt: 'მდინარე ენგურის სწრაფი დინება კლდოვან და ტყიან ხეობაში',
     metrics: [
@@ -205,8 +212,8 @@ export const SVANETI_CHAPTERS: SvanetiChapter[] = [
       'სვანეთის რელიეფი ფორმირებულია ალპური ოროგენეზისა და მეოთხეული გამყინვარების ზემოქმედებით. რეგიონს ჩრდილოეთიდან ზღუდავს კავკასიონის მთავარი ქედი საქართველოს უმაღლესი მწვერვალებით — შხარა (5,193 მ), ჯანღა (5,059 მ), თეთნულდი (4,858 მ) და ლეგენდარული უშბა (4,710 მ). სამხრეთით გადაჭიმულია სვანეთის, ეგრისისა და კოდორის ქედები, ხოლო ქანებში გაბატონებულია პალეოზოური გრანიტები, კრისტალური ფიქლები და იურული თიხაფიქლები. მაღალმთიან სარტყელში კარგად არის გამოხატული ტროგული ხეობები, ცირკები და მორენული ნალექები, სადაც განლაგებულია ისეთი მძლავრი მყინვარები, როგორიცაა ლეხზირი, წანერი, ტვიბერი და ადიში.',
       'კლიმატი სვანეთში მკაფიო სიმაღლებრივ ზონალობას ემორჩილება. ზემო სვანეთის ქვაბულებში 1,800 მეტრამდე ჩამოყალიბებულია ნოტიო ზომიერად ცივი ჰავა გრძელი, უხვთოვლიანი ზამთრითა და გრილი, ხანმოკლე ზაფხულით; მესტიაში იანვრის საშუალო ტემპერატურა დაახლოებით -6°C-ია, ხოლო ივლისისა +16°C. 2,000 მეტრს ზემოთ ვრცელდება მკაცრი ალპური და ნივალური ჰავა მარადიული თოვლითა და მყინვარებით. ქვემო სვანეთი შავი ზღვის ტენიანი ჰაერის მასების უფრო თავისუფალი შეღწევის გამო შედარებით რბილი ზამთრითა და მეტი ნალექიანობით ხასიათდება.',
     ],
-    image: `${import.meta.env.BASE_URL}src/assets/images/svaneti_caucasus_glaciers_1796310033074.jpg`,
-    bgImage: `${import.meta.env.BASE_URL}src/assets/images/svaneti_caucasus_glaciers_1796310033074.jpg`,
+    image: caucasusGlaciersImg,
+    bgImage: caucasusGlaciersImg,
     imageCaption: 'სურ. 5 — ცენტრალური კავკასიონის მყინვარული ქედები და მაღალმთიანი ნივალური ზონა',
     imageAlt: 'კავკასიონის დათოვლილი მწვერვალები და მყინვარები ღრუბლების ზღვის თავზე',
     metrics: [
@@ -226,8 +233,8 @@ export const SVANETI_CHAPTERS: SvanetiChapter[] = [
       'სვანეთის კულტურული და ბუნებრივი ღირსშესანიშნაობები მსოფლიო მნიშვნელობის მემკვიდრეობას ქმნის. განსაკუთრებულ ადგილს იკავებს ზემო სვანეთის შუა საუკუნეების საფორტიფიკაციო არქიტექტურა — სვანური ქვის კოშკები, რომლებიც IX–XIII საუკუნეებში საცხოვრებელ და თავდაცვით ფუნქციას ასრულებდა. უშგულის თემი, რომელიც ზღვის დონიდან 2,100 მეტრზე მაღლა მდებარეობს, ოთხ ისტორიულ სოფელს აერთიანებს და მესტიასთან ერთად შესულია იუნესკოს მსოფლიო მემკვიდრეობის ძეგლთა ნუსხაში.',
       'რელიგიური და სამუზეუმო მემკვიდრეობიდან გამორჩეულია უშგულის XI–XII საუკუნეების ღვთისმშობლის სახელობის ლამარიას ტაძარი და სვანეთის ისტორიისა და ეთნოგრაფიის მუზეუმი მესტიაში, სადაც დაცულია უნიკალური ჭედური ხატები და ხელნაწერები. ბუნების ძეგლებს შორის კი განსაკუთრებით შთამბეჭდავია მწვერვალ უშბის ძირში მოთავსებული ალპური ქორულდის ტბები, ბეჩოს ხეობაში მდებარე შდუგრას მძლავრი ჩანჩქერი, თეთნულდისა და ჭალაადის მყინვარები, აგრეთვე ჰაწვალისა და თეთნულდის სამთო-სათხილამურო ზონები.',
     ],
-    image: `${import.meta.env.BASE_URL}src/assets/images/svaneti_tetnuldi_meadows_1796310033764.jpg`,
-    bgImage: `${import.meta.env.BASE_URL}src/assets/images/svaneti_tetnuldi_meadows_1796310033764.jpg`,
+    image: tetnuldiMeadowsImg,
+    bgImage: tetnuldiMeadowsImg,
     imageCaption: 'სურ. 6 — ალპური მდელოები, უძველესი ქვის სალოცავი და თეთნულდის მყინვარული პანორამა',
     imageAlt: 'ალპური ყვავილოვანი მდელო, ქვის ეკლესია და მთა თეთნულდი',
     metrics: [
@@ -247,8 +254,8 @@ export const SVANETI_CHAPTERS: SvanetiChapter[] = [
       'სვანეთი წარმოადგენს იშვიათ მაგალითს იმისა, თუ როგორ განსაზღვრავს ფიზიკური გეოგრაფია — მთიანი რელიეფი, მკაცრი კლიმატი და მყინვარული მდინარეთა ქსელი — ადამიანთა საზოგადოების ისტორიულ განვითარებას, არქიტექტურასა და კულტურულ იდენტობას. ბუნებრივმა იზოლაციამ სვანეთში საუკუნეების განმავლობაში შეინარჩუნა ისეთი ეკოსისტემები და მატერიალური ძეგლები, რომლებიც დღეს კაცობრიობის საერთო მემკვიდრეობად არის აღიარებული.',
       'თანამედროვე ეპოქაში სვანეთის გეოგრაფიული კვლევა განსაკუთრებულ აქტუალობას იძენს გლობალური კლიმატური ცვლილებებისა და მყინვარების უკანდახევის ფონზე, რადგან ენგურისა და ცხენისწყლის აუზები პირდაპირ განაპირობებენ რეგიონის წყლის რესურსებსა და ენერგოუსაფრთხოებას. ეკოლოგიური წონასწორობის დაცვა, გეოლოგიური რისკების მართვა და პასუხისმგებლიანი სამთო-ეკოლოგიური ტურიზმის განვითარება უზრუნველყოფს ამ უნიკალური მხარის მდგრად მომავალს მომავალი თაობებისთვის.',
     ],
-    image: `${import.meta.env.BASE_URL}src/assets/images/svaneti_ushguli_towers_1796310031546.jpg`,
-    bgImage: `${import.meta.env.BASE_URL}src/assets/images/svaneti_caucasus_glaciers_1796310033074.jpg`,
+    image: ushguliTowersImg,
+    bgImage: caucasusGlaciersImg,
     imageCaption: 'სურ. 7 — უშგულის მაღალმთიანი პეიზაჟი — ბუნებისა და კულტურის ჰარმონია',
     imageAlt: 'სვანეთის მთები და ისტორიული კოშკები',
     metrics: [
@@ -265,7 +272,7 @@ export const ATLAS_PAGES: AtlasPageMeta[] = [
     id: 'home',
     shortLabel: 'მთავარი',
     title: 'მთავარი გვერდი',
-    bgImage: `${import.meta.env.BASE_URL}src/assets/images/svaneti_hero_ushba_1796310030653.jpg`,
+    bgImage: heroUshbaImg,
   },
   ...SVANETI_CHAPTERS.map((ch, idx) => ({
     id: ch.id as PageId,
@@ -277,6 +284,6 @@ export const ATLAS_PAGES: AtlasPageMeta[] = [
     id: 'terrain-3d',
     shortLabel: '3D რელიეფი',
     title: 'ინტერაქტიული 3D რელიეფი',
-    bgImage: `${import.meta.env.BASE_URL}src/assets/images/svaneti_caucasus_glaciers_1796310033074.jpg`,
+    bgImage: caucasusGlaciersImg,
   },
 ];
