@@ -25,4 +25,4 @@
 - `src/components/SvanetiTerrain3D.tsx` — ინტერაქტიული 3D Three.js რელიეფი (შხარა, უშბა, ენგური, სვანური კოშკები)
 - `src/components/HeroSection.tsx` — მთავარი გვერდი და თავების სარჩევი
 - `src/components/ChapterSection.tsx` — თითოეული გეოგრაფიული თავის გვერდი ბლარითა და 3D-დახრის ფოტოებით
-- `src/components/ElevationProfileStrip.tsx` — ჰიფსომეტრიული სიმაღლებრივი ჭრილის ანიმირებული დიაგრამა
+- `src/components/ElevationProfileStrip.tsx` — ჰიფსომეტრიული სიმაღლებრივი ჭრილის ანიმირებული  დიაგრამა
