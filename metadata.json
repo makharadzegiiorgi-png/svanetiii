@@ -1,0 +1,6 @@
+{
+  "name": "სვანეთი — გეოგრაფიული ატლასი",
+  "description": "სვანეთის გეოგრაფიული მიმოხილვა ინტერაქტიული 3D რელიეფით, ანიმაციებითა და მაღალი ხარისხის ფოტომასალით.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
